@@ -81,6 +81,7 @@ epkgs: with epkgs; [
 
   ### AI/LLM
   gptel
+  gptel-agent
   ellama
   
   ### common lisp
