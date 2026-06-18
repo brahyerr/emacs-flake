@@ -80,6 +80,7 @@ epkgs: with epkgs; [
   glsl-mode
 
   ### AI/LLM
+  agent-shell
   gptel
   gptel-agent
   ellama
